@@ -21,10 +21,6 @@ jobs:
     - name: Install dependencies
       run: |
         pip install -r requirements.txt
-        pip install dvc[s3]
-
-    - name: Pull Data
-      run: dvc pull
 
     - name: Train Model
       run: python train.py
